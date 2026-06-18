@@ -4,8 +4,81 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Coffee Sales Table</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="https://cdn.datatables.net/1.10.25/css/jquery.dataTables.min.css">
 </head>
 <body>
+    <main class="max-w-5xl mx-auto mt-8 px-4 sm:px-6 lg:px-8">
+        <h1 class="text-2xl font-semibold mb-4">Coffee Sales — DataTable ejemplo</h1>
+
+        <div class="bg-white rounded shadow p-4">
+            <table id="sales" class="min-w-full divide-y divide-gray-200 display">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Origen</th>
+                        <th>Cantidad</th>
+                        <th>Precio (USD)</th>
+                        <th>Fecha</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Espresso Roast</td>
+                        <td>Colombia</td>
+                        <td>120</td>
+                        <td>8.50</td>
+                        <td>2026-06-01</td>
+                    </tr>
+                    <tr>
+                        <td>House Blend</td>
+                        <td>Ethiopía</td>
+                        <td>80</td>
+                        <td>6.75</td>
+                        <td>2026-06-02</td>
+                    </tr>
+                    <tr>
+                        <td>Single Origin</td>
+                        <td>Brasil</td>
+                        <td>200</td>
+                        <td>9.20</td>
+                        <td>2026-06-03</td>
+                    </tr>
+                    <tr>
+                        <td>Cold Brew</td>
+                        <td>Guatemala</td>
+                        <td>50</td>
+                        <td>7.00</td>
+                        <td>2026-06-04</td>
+                    </tr>
+                    <tr>
+                        <td>Decaf</td>
+                        <td>México</td>
+                        <td>30</td>
+                        <td>6.00</td>
+                        <td>2026-06-05</td>
+                    </tr>
+                    <tr>
+                        <td>Light Roast</td>
+                        <td>Kenya</td>
+                        <td>95</td>
+                        <td>7.80</td>
+                        <td>2026-06-06</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- jQuery + DataTables -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.25/js/jquery.dataTables.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('#sales').DataTable({
+                responsive: true
+            });
+        });
+    </script>
 </body>
 </html>
