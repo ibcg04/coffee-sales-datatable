@@ -1,3 +1,3 @@
-# JavaScript - Rquerimientos Asíncronos
+# JavaScript - Requerimientos Asíncronos
 
 Iván Benjamín Cedeño Gonzabay
